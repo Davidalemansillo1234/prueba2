@@ -1,0 +1,40 @@
+.registro{
+  /* Tamaño */
+  padding: 12px 24px;
+  width: 200px;          /* opcional */
+
+  /* Colores */
+ background: #888780;
+    color: #F1EFE8;
+
+  /* Bordes */
+  border: none;
+  border-radius: 8px;    /* esquinas redondeadas */
+
+  /* Texto */
+  font-size: 16px;
+  font-weight: bold;
+  color: #00f2fe;
+
+  /* Cursor */
+  cursor: pointer;
+  
+  }
+  .registro:hover {
+  background-color: gray;  /* color más oscuro */
+  transform: scale(1.05);     /* crece un poco */
+  
+}
+
+.registro{
+    background: transparent;
+    color: #00f2fe;
+    border: 2px solid #00f2fe;
+}
+  .contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-color: #00f2fe;
+  }
+ 
